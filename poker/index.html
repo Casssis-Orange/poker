@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>テキサスホールデム</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="table">
+
+  <div id="board-container">
+    <h2>ボード</h2>
+    <div id="board"></div>
+  </div>
+
+  <div id="players-container"></div>
+
+  <div id="pot-container">
+    <h2>ポット</h2>
+    <div id="pot">0</div>
+  </div>
+
+  <div id="action-container">
+    <h2>現在のターン: <span id="current-turn">P1</span></h2>
+    <input type="number" id="action-amount" value="50" min="1">
+    <div id="buttons">
+      <button id="betBtn">BET/RAISE</button>
+      <button id="callBtn">CALL</button>
+      <button id="foldBtn">FOLD</button>
+      <button id="allinBtn">ALL-IN</button>
+    </div>
+  </div>
+
+  <div id="history-container">
+    <h2>アクション履歴</h2>
+    <div id="history"></div>
+  </div>
+
+  <div id="winner-container">
+    <h2>勝者</h2>
+    <div id="winner"></div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
